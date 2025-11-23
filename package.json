@@ -1,0 +1,30 @@
+{
+  "name": "mesh-polymarket-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for riddles with x402 payment integration",
+  "main": "dist/mcp.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start:mcp": "node dist/mcp.js",
+    "start:x402": "node dist/x402.js",
+    "dev:mcp": "tsx src/mcp.ts",
+    "dev:x402": "tsx src/x402.ts"
+  },
+  "dependencies": {
+    "@coinbase/x402": "^0.7.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "fastmcp": "^3.22.0",
+    "js-yaml": "^4.1.0",
+    "x402-express": "^0.7.1",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
